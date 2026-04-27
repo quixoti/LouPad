@@ -1,0 +1,22 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^20.11.0",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3",
+    "vigemclient": "^1.5.3"
+  }
+}
